@@ -22,6 +22,7 @@
 		"reviews"
 	],
 	"scripts": {
+		"verify": "node tools/trust/verify.mjs",
 		"build": "n8n-node build",
 		"build:watch": "tsc --watch",
 		"dev": "n8n-node dev",
